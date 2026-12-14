@@ -143,7 +143,7 @@ An install made before the tool had its own Python moves over with `bash ~/offli
 
 ## Demo source
 
-`python3 scripts/make_demo.py ~/demo/screen_recording.webm` makes a clip like the one that started this project:
+`python3 scripts/make_demo.py ~/demo/C0171_1.mp4m` makes a clip like the one that started this project:
 a VP9/Opus `.webm` screen recording with variable frame rate, no color tags, no timecode and an uneven audio level.
 
 ## Tests
